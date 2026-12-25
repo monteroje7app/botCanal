@@ -1,5 +1,5 @@
 Teams: CJ11
-Generated (UTC): 2026-12-23T07:11:51.278238+00:00
+Generated (UTC): 2026-12-25T07:09:46.983880+00:00
 Matches: 1
 
 - 2027-01-16 14:00 CJ11 ⚪ blanco Campo 3 (NORTE)
